@@ -1,0 +1,6 @@
+{
+  "name": "BrickShip AR",
+  "description": "Native Android ARCore & OpenGL ES 3.0 flight experience for a brick-built toy spaceship with QR marker pose estimation and Jetpack Compose LEGO controller HUD.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
